@@ -1,0 +1,43 @@
+{
+  "size": { "w": 800, "h": 600 },
+  "products": {
+    "beton-m100": { "local": "m150.jpg" },
+    "beton-m150": { "local": "p2.jpg" },
+    "beton-m200": { "local": "m200.jpg" },
+    "beton-m250": { "local": "granit.jpg" },
+    "beton-m300": { "pexels": 2536667 },
+    "beton-m350": { "local": "graviy.jpg" },
+    "beton-m400": { "local": "m400.jpg" },
+    "beton-m450": { "local": "p3.jpg" },
+    "beton-m500": { "pexels": 12165853 },
+    "beton-m550": { "pexels": 3237056 },
+
+    "special-pmd5-m100": { "local": "mont.jpg" },
+    "special-pmd10-m200": { "pexels": 259200 },
+    "special-pmd15-m300": { "pexels": 3860218 },
+    "special-fibro-m100": { "pexels": 2219024 },
+    "special-fibro-m300": { "pexels": 1762851 },
+    "special-keramzit-m150": { "pexels": 962323 },
+    "special-gidro-m300": { "local": "cps.jpg" },
+    "special-toshiy-m100": { "pexels": 1078884 },
+    "special-pesobeton-m300": { "pexels": 2421256 },
+
+    "rastvor-klad-m150": { "local": "klad.jpg" },
+    "rastvor-mont-m200": { "pexels": 534220 },
+    "rastvor-klad-m100": { "pexels": 1762851 },
+    "rastvor-cps-11-m400": { "pexels": 1486781 },
+    "rastvor-cps-13-m300": { "pexels": 2219024 },
+
+    "armatura-a500s-12": { "local": "p5.jpg" },
+    "armatura-a500s-16": { "local": "p4.jpg" },
+    "armatura-a240-8": { "pexels": 7931 },
+    "armatura-25g2s-20": { "local": "p6.jpg" },
+
+    "pesok-stroitelny": { "local": "p1.jpg" },
+
+    "arenda-abn-20-24": { "local": "abn1.jpg" },
+    "arenda-abn-26-32": { "local": "abn2.jpg" },
+    "arenda-pumi": { "local": "pumi.jpg" },
+    "arenda-abn-34-38": { "pexels": 3990359 }
+  }
+}

@@ -1,0 +1,11 @@
+name = "beto-ai"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Секреты задаются командой `wrangler secret put`, НЕ здесь:
+#   wrangler secret put GEMINI_API_KEY
+#   wrangler secret put SYSTEM_PROMPT   (опционально; иначе встроенный промпт)
+#
+# Маршрут после деплоя: https://beto-ai.<account>.workers.dev
+# Этот URL (+ /chat можно не добавлять, воркер слушает корень POST) вставьте в
+# ai-konsultant.html → window.BetoAIConfig.endpoint

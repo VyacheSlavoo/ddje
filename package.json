@@ -1,0 +1,31 @@
+{
+  "name": "site",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "migrate:slugs": "node scripts/migrate-slugs-latin.mjs",
+    "build:landings": "node scripts/build-product-landings.mjs",
+    "fetch:articles": "node scripts/fetch-articles.mjs",
+    "build:articles": "node scripts/build-articles.mjs",
+    "sitemap": "node scripts/generate-sitemap.mjs",
+    "audit:landings": "node scripts/audit-static-html.mjs && node scripts/audit-product-landings.mjs --file",
+    "audit:main": "node scripts/audit-main-pages.mjs",
+    "audit:articles": "node scripts/audit-articles.mjs",
+    "fix:articles-encoding": "node scripts/fix-articles-encoding.mjs",
+    "serve": "npx --yes serve -l 8765",
+    "serve:clean": "npx --yes serve -s -l 8765",
+    "test:serve": "node scripts/test-serve.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "framer-motion": "^12.40.0"
+  },
+  "devDependencies": {
+    "uipro-cli": "^2.2.3"
+  }
+}

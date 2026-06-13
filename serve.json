@@ -1,0 +1,18 @@
+{
+  "cleanUrls": false,
+  "directoryListing": false,
+  "redirects": [
+    { "source": "/", "destination": "/index.html", "type": 302 },
+    { "source": "/index", "destination": "/index.html", "type": 302 },
+    { "source": "/catalog", "destination": "/catalog.html", "type": 302 },
+    { "source": "/ai-konsultant", "destination": "/ai-konsultant.html", "type": 302 },
+    { "source": "/arenda-tehniki", "destination": "/arenda-tehniki.html", "type": 302 },
+    { "source": "/o-kompanii", "destination": "/o-kompanii.html", "type": 302 },
+    { "source": "/beton-m200", "destination": "/beton-m200.html", "type": 302 },
+    { "source": "/beton-m300", "destination": "/beton-m300.html", "type": 302 }
+  ],
+  "rewrites": [
+    { "source": "/articles", "destination": "/articles/index.html" },
+    { "source": "/articles/", "destination": "/articles/index.html" }
+  ]
+}

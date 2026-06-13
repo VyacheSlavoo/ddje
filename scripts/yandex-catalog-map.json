@@ -1,0 +1,45 @@
+{
+  "sources": {
+    "kommunarka": "https://yandex.ru/maps/org/beto_/44242454130/prices/",
+    "krasnogorsk": "https://yandex.ru/maps/org/beto_/211798568924/prices/"
+  },
+  "note": "Цены сверены 2026-06-01 с прайсом «Представитель организации» (одинаков на обеих точках). Варианты П3/П4 — на сайте базовая позиция с минимальной ценой из карточки.",
+  "site_to_yandex": {
+    "beton-m100": {"yandex": "Бетон Товарный B 7,5 М100", "price": 4975},
+    "beton-m150": {"yandex": "Бетон Товарный B12,5 М150", "price": 3900},
+    "beton-m200": {"yandex": "Бетон Товарный B15 М200", "price": 5350},
+    "beton-m250": {"yandex": "Бетон Товарный B20 М250", "price": 5800},
+    "beton-m300": {"yandex": "Бетон Товарный B22,5 М300", "price": 5950},
+    "beton-m350": {"yandex": "Бетон Товарный B25 М350", "price": 6200},
+    "beton-m400": {"yandex": "Бетон Товарный B30 М400", "price": 6400},
+    "beton-m450": {"yandex": "Бетон Товарный B35 M450", "price": 6650},
+    "beton-m500": {"yandex": "Бетон Товарный B40 M500", "price": 6750},
+    "beton-m550": {"yandex": "Бетон Товарный B40 М550", "price": 6850},
+    "special-pmd5-m100": {"yandex": "Бетон с ПМД-5 М100 B7,5 F75 W2 П4", "price": 3750},
+    "special-pmd10-m200": {"yandex": "Бетон с ПМД-10 М200 B15 F100 W4 П3", "price": 4400},
+    "special-pmd15-m300": {"yandex": "Бетон с ПМД-15 М300 B22,5 F150 W6 П3", "price": 5750},
+    "special-fibro-m100": {"yandex": "Фибробетон М100 B7,5 F75 W2 П1", "price": 4150},
+    "special-fibro-m300": {"yandex": "Фибробетон М300 B22,5 F150 W6 П1", "price": 4720},
+    "special-keramzit-m150": {"yandex": "Керамзитобетон B12,5 M150 П3", "price": 4250},
+    "special-gidro-m300": {"yandex": "Гидротехнический бетон М300 F100 W8 П4", "price": 4550},
+    "special-toshiy-m100": {"yandex": "Тощий бетон М100", "price": 3800},
+    "special-pesobeton-m300": {"yandex": "Пескобетон М300", "price": 4700},
+    "rastvor-klad-m150": {"yandex": "Кладочный раствор М150", "price": 5100},
+    "rastvor-mont-m200": {"yandex": "Монтажный раствор М200", "price": 5450},
+    "rastvor-cps-11-m400": {"yandex": "ЦПС 1:1 М400", "price": 6200},
+    "rastvor-cps-13-m300": {"yandex": "ЦПС 1:3 М300", "price": 4900},
+    "armatura-a500s-12": {"yandex": "Арматура 12мм А3 А500С", "price": 41000},
+    "armatura-a500s-16": {"yandex": "Арматура 16мм А3 А500С", "price": 40000},
+    "armatura-a240-8": {"yandex": "Арматура 8мм А1 А240", "price": 47200},
+    "armatura-a500s-20": {"yandex": "Арматура 20мм А3 А500С", "price": 40000, "replaces_slug": "armatura-25g2s-20"},
+    "arenda-abn-20-24": {"yandex": "Аренда автобетононасоса (АБН) 20-24м.", "price": 3200},
+    "arenda-abn-26-32": {"yandex": "Аренда автобетононасоса (АБН) 26-32м.", "price": 3500},
+    "arenda-pumi": {"yandex": "Аренда миксера (PUMI) с бетононасосом", "price": 3000},
+    "arenda-abn-34-38": {"yandex": "Аренда автобетононасоса (АБН) 34-38м.", "price": 3900}
+  },
+  "removed_not_in_yandex": [
+    {"slug": "rastvor-klad-m100", "reason": "В прайсе нет «Кладочный раствор М100» (есть М50, М75, М150)"},
+    {"slug": "pesok-stroitelny", "reason": "В прайсе Яндекс.Карт нет песка"},
+    {"slug": "armatura-25g2s-20", "reason": "В прайсе нет марки 25Г2С; заменено на «Арматура 20мм А3 А500С»"}
+  ]
+}

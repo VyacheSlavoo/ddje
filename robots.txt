@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /assets/js/
+
+# После смены домена: node scripts/generate-sitemap.mjs
+# (берёт siteUrl из assets/js/site-config.js, по умолчанию https)
+# Если на хостинге только http: SITE_URL=http://ваш-домен.ru node scripts/generate-sitemap.mjs
+
+Sitemap: https://beton-vkrasnogorske.ru/sitemap.xml

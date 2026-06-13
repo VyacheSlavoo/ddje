@@ -1,0 +1,26 @@
+# Пример для продакшена: статика Бето+ с явными .html в канонических URL.
+# Скопируйте в /etc/nginx/sites-available/ и укажите root на каталог сайта.
+
+server {
+    listen 80;
+    server_name beton-vkrasnogorske.ru www.beton-vkrasnogorske.ru;
+    root /var/www/beto;
+    index index.html;
+
+    charset utf-8;
+
+    # Канон — URL с расширением .html (как в sitemap и link rel=canonical)
+    location / {
+        try_files $uri $uri.html $uri/ =404;
+    }
+
+    # Опционально: редирект «чистых» URL без .html на канон (как у serve -s, но явно)
+    # location ~ ^/p/([^./]+)$ {
+    #     return 301 /p/$1.html;
+    # }
+
+    location ~* \.(css|js|jpg|jpeg|png|gif|webp|svg|ico|woff2?)$ {
+        expires 7d;
+        add_header Cache-Control "public, immutable";
+    }
+}
