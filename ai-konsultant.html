@@ -392,7 +392,7 @@
        по каталогу (без сервера, 0% выдумок). Ключ хранится ТОЛЬКО на прокси. */
   (function () {
     var isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
-    var PROD_ENDPOINT = ''; // напр. 'https://beto-ai.<account>.workers.dev'
+    var PROD_ENDPOINT = 'https://beto-ai.betoplus.workers.dev';
     window.BetoAIConfig = { endpoint: isLocal ? 'http://127.0.0.1:8787' : PROD_ENDPOINT };
   })();
 </script>
